@@ -1489,12 +1489,6 @@ body.offcanvas #colorlib-aside {
     color: #51443B;
 }
 
-
-/* Icone servizi: manteniamo lo stile originale */
-.colorlib-feature .colorlib-icon {
-    background: rgba(0, 0, 0, 0.03);
-}
-
 .colorlib-feature .colorlib-icon i {
     color: #000000 !important;
 }
