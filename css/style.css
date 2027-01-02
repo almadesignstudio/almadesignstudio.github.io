@@ -1266,3 +1266,231 @@ body.offcanvas {
 }
 
 
+
+/* ==========================================
+   ALMA STUDIO - PALETTE CALDA
+   Ispirazione: terrazzo naturale
+========================================== */
+
+/* Colori principali */
+body {
+    background-color: #F5F0E8;
+    color: #51483F;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #51443B;
+}
+
+/* Link */
+a,
+a:hover,
+a:active,
+a:focus {
+    color: #B9785B;
+}
+
+/* Selezione del testo */
+::-webkit-selection,
+::-moz-selection,
+::selection {
+    background: #C58D70;
+    color: #FFFFFF;
+}
+
+/* Barra laterale */
+#colorlib-aside,
+body.offcanvas #colorlib-aside {
+    background: #51443B;
+}
+
+/* Logo */
+#colorlib-aside #colorlib-logo a {
+    color: #F5F0E8;
+}
+
+/* Menu */
+#colorlib-aside #colorlib-main-menu ul li a {
+    color: rgba(245, 240, 232, 0.75);
+}
+
+#colorlib-aside #colorlib-main-menu ul li a:hover,
+#colorlib-aside #colorlib-main-menu ul li.colorlib-active a {
+    color: #D9A88D;
+}
+
+#colorlib-aside #colorlib-main-menu ul li a:after {
+    background-color: #C58D70;
+}
+
+/* Footer laterale */
+#colorlib-aside .colorlib-footer {
+    color: rgba(245, 240, 232, 0.65);
+}
+
+#colorlib-aside .colorlib-footer ul li a:hover {
+    color: #D9A88D;
+}
+
+/* Titoli delle sezioni e linee decorative */
+.colorlib-heading:after {
+    background: #C58D70;
+}
+
+/* Sfondi delle sezioni */
+.colorlib-bg-color {
+    background: #F5F0E8;
+}
+
+.overlap {
+    background: #EEE5DA;
+}
+
+/* Servizi */
+.services-wrap .desc {
+    background: #EEE5DA;
+}
+
+.colorlib-feature .colorlib-icon {
+    background: #E8DED2;
+}
+
+.colorlib-feature .colorlib-icon i {
+    color: #8A6652 !important;
+}
+
+.colorlib-feature.colorlib-feature-sm .colorlib-text .colorlib-icon i {
+    color: #B9785B;
+}
+
+/* Icone e passaggi */
+.steps .icon span {
+    background: #F5F0E8;
+    border-color: #D8C8B8;
+}
+
+.steps .icon span i {
+    color: #8A6652;
+}
+
+.steps:hover i,
+.steps.active i {
+    color: #B9785B !important;
+}
+
+/* Pulsanti */
+.btn-primary {
+    background: #B9785B;
+    border-color: #B9785B;
+    color: #FFFFFF;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+    background: #96664F !important;
+    border-color: #96664F !important;
+    color: #FFFFFF;
+}
+
+.btn-primary.btn-outline {
+    background: transparent;
+    color: #A66F54;
+    border-color: #A66F54;
+}
+
+.btn-primary.btn-outline:hover {
+    background: #B9785B;
+    color: #FFFFFF;
+}
+
+/* Pulsanti nella prima pagina */
+#colorlib-hero .flexslider .slider-text > .slider-text-inner .desc {
+    background: #B9785B;
+}
+
+/* Progetti */
+.project .desc {
+    background: rgba(81, 68, 59, 0.86);
+}
+
+.project .desc .con .icon span a {
+    background: #8A6652;
+    color: #FFFFFF;
+}
+
+.project .desc .con .icon i {
+    color: #F5F0E8;
+}
+
+/* Progetti su smartphone */
+@media screen and (max-width: 768px) {
+    .project .desc {
+        background: rgba(81, 68, 59, 0.65) !important;
+    }
+
+    .project .desc h3,
+    .project .desc h3 a,
+    .project .desc span {
+        color: #FFFFFF !important;
+    }
+}
+
+/* Moduli e campi di contatto */
+.form-control {
+    background: #EEE8DF;
+    color: #51443B;
+    border: 1px solid #D8C8B8;
+}
+
+.form-control:active,
+.form-control:focus {
+    background: #F9F6F1;
+    border-color: #B9785B;
+}
+
+/* Pannelli */
+.panel-heading a {
+    background: #51443B;
+    color: #FFFFFF;
+}
+
+.panel-heading a.collapsed {
+    background: #EEE5DA;
+    color: #51443B;
+    border-color: #D8C8B8 !important;
+}
+
+.panel-body {
+    border-color: #D8C8B8 !important;
+}
+
+/* Paginazione */
+.pagination li a:hover,
+.pagination li a:focus,
+.pagination li.active a {
+    background: #B9785B;
+    border-color: #B9785B !important;
+    color: #FFFFFF;
+}
+
+/* Social */
+.colorlib-social li a {
+    color: #51443B;
+}
+
+.colorlib-social li a:hover,
+.colorlib-social li a:focus {
+    color: #B9785B;
+}
+
+/* Icona menu mobile */
+.colorlib-nav-toggle i,
+.colorlib-nav-toggle i::before,
+.colorlib-nav-toggle i::after {
+    background: #51443B;
+}
+
+.colorlib-nav-toggle i {
+    color: #51443B;
+}
